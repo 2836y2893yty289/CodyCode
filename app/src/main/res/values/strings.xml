@@ -1,0 +1,18 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">Cody Quest</string>
+    <string name="nav_home">Home</string>
+    <string name="nav_adventure">Adventure</string>
+    <string name="nav_quests">Quests</string>
+    <string name="nav_summon">Summon</string>
+    <string name="nav_collection">Collection</string>
+    <string name="nav_profile">Cody</string>
+    <string name="cd_cody_avatar">Cody character avatar</string>
+    <string name="cd_back_to_trail">Back to trail</string>
+    <string name="cd_coins">Coins</string>
+    <string name="cd_tickets">Summon tickets</string>
+    <string name="cd_hearts">Hearts</string>
+    <string name="cd_streak">Daily streak</string>
+    <string name="cd_locked_character">Locked character</string>
+    <string name="cd_sound_toggle">Toggle sound effects</string>
+</resources>

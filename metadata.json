@@ -1,0 +1,6 @@
+{
+  "name": "Cody Quest",
+  "description": "Learn Python through an interactive adventure across five cosmic worlds, earn rewards, and collect 50 unique Cody characters.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
